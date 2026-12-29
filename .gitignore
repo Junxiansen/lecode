@@ -1,0 +1,7 @@
+# 忽略 Mac 系统文件和编译产物
+.DS_Store
+*.dSYM/
+*.out
+a.out
+# 忽略 VS Code 个人配置（如果你想同步配置就删掉下面这行）
+.vscode/
